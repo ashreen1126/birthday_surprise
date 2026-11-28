@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Mission 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="emojiContainer"></div>
+
+    <!-- SCREEN 1: WELCOME -->
+    <section id="welcomeScreen" class="screen active">
+        <div class="card">
+
+            <div class="decorations">🎀 ✨ 💗 ✨ 🎀</div>
+
+            <h1>HEY BIRTHDAY GIRL!</h1>
+
+            <h2>Nikkath paagall 😂</h2>
+
+            <p>
+                A very special surprise has been prepared
+                for one very annoying human.
+            </p>
+
+            <p class="warning">
+                ⚠️ Warning: This website contains embarrassing
+                memories, emotional damage and excessive drama.
+            </p>
+
+            <button onclick="goToScreen('passwordScreen')">
+                OPEN YOUR SURPRISE 🎁
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- SCREEN 2: PASSWORD -->
+    <section id="passwordScreen" class="screen">
+        <div class="card">
+
+            <h1>🔐 SECRET ACCESS</h1>
+
+            <p>Before entering, prove that you're the NIKKATH FATHIMAA!</p>
+
+            <p class="hint">
+                Hint: It's something about meeee!!! 😂
+            </p>
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter secret password"
+            >
+
+            <button onclick="checkPassword()">
+                UNLOCK 🔓
+            </button>
+
+            <p id="errorMessage"></p>
+
+            <button class="secondary" onclick="goToScreen('welcomeScreen')">
+                ← GO BACK
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- SCREEN 3: BIRTHDAY WISHES -->
+    <section id="birthdayScreen" class="screen">
+        <div class="card birthday-card">
+
+            <div class="decorations">🎉 🎊 🎂 🎊 🎉</div>
+
+            <h1>HAPPY BIRTHDAY NIKKATHHH!</h1>
+
+            <h2>Officially older. Unfortunately, not wiser. 😂</h2>
+
+            <!-- CAKE -->
+            <div class="cake">
+                <div class="candles">
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                </div>
+
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+            </div>
+
+            <h2 class="wish-title">🎂 HAPPY BIRTHDAY CHUDAILLL! 🎂</h2>
+
+            <p class="wish-message">
+                Wishing you a lifetime of endless happiness, laughter,
+                success, beautiful memories and everything
+                your heart wishes for 💗
+            </p>
+
+            <p class="wish-message">
+                May your days be filled with love, your dreams
+                come true, and your life always have reasons
+                to smile. 🌸
+            </p>
+
+            <p class="wish-message">
+                Stay happy, stay healthy, and keep being
+                the crazy person you are! 😂
+            </p>
+
+            <button onclick="goToScreen('messageScreen')">
+                READ YOUR MESSAGES 💌
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- SCREEN 4: PERSONAL MESSAGES -->
+    <section id="messageScreen" class="screen">
+        <div class="card message-card">
+
+            <div class="decorations">💌 💗 🥹 💗 💌</div>
+
+            <h1>MESSAGES FOR YOU</h1>
+
+            <p class="subtitle">
+                Okay... serious mode for a little bit. 🥹
+            </p>
+
+            <div class="message-box">
+
+                <h2>First of all... 😂</h2>
+
+                <p>
+                    Congratulations on surviving another year
+                    of being dramatic, annoying, loud, and
+                    somehow STILL everyone's favourite doctor. 😭😂
+                </p>
+
+                <p class="pink-text">
+                    Maturity level: Still buffering... ⏳
+                </p>
+
+            </div>
+
+
+            <div class="message-box">
+
+                <h2>Things I need you to know 💗</h2>
+
+                <p>
+                    You're a certified pagal, but honestly,
+                    life would be boring without you but it would be peaceful. 😭
+                </p>
+
+                <p>
+                    Thank you for tolerating me.
+                    Actually, YOU should be thanking ME.
+                    I deserve an award for dealing with you. 🏆
+                </p>
+
+                <p>
+                    Even though your brain runs on 2% battery,
+                    you're still one of my favourite humans.
+                </p>
+
+            </div>
+
+
+            <div class="message-box">
+
+                <h2>Some important instructions 😂</h2>
+
+                <p>
+                    Stay the same annoying person,
+                    but maybe change a LITTLE.
+                </p>
+
+                <p>
+                    And remember:
+                    your salary is half mine.
+                    NO COMPROMISE. 💰
+                </p>
+
+                <p>
+                    Brain software upgrade recommended.
+                    Please install when available. 🤖
+                </p>
+
+            </div>
+
+
+            <div class="message-box final-message">
+
+                <h2>One last thing... 🥹</h2>
+
+                <p>
+                    No matter how much I roast you,
+                    you're always going to be special to me.
+                </p>
+
+                <p>
+                    I hope this year gives you the happiness,
+                    peace, success and love that you deserve.
+                </p>
+
+                <h2>Hate you, you annoying creature! 😂💗</h2>
+
+                <p>Happy Birthday once again! 🎂</p>
+
+            </div>
+
+
+            <button onclick="goToScreen('photoRevealScreen')">
+                OKAY... SHOW ME THE EVIDENCE 👀
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- SCREEN 5: PHOTO REVEAL INTRO -->
+    <section id="photoRevealScreen" class="screen">
+        <div class="card">
+
+            <div class="decorations">📸 👀 🤭 📸</div>
+
+            <h1>WAIT A MINUTE...</h1>
+
+            <h2>Are you REALLY ready? 😂</h2>
+
+            <p>
+                The following section contains classified
+                birthday girl evidence.
+            </p>
+
+            <p class="warning">
+                ⚠️ Possible side effects: Laughing,
+                embarrassment and denial.
+            </p>
+
+            <button onclick="revealPhotos()">
+                REVEAL THE PHOTOS 📸
+            </button>
+
+            <button class="secondary" onclick="goToScreen('messageScreen')">
+                ← BACK TO MESSAGES
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- SCREEN 6: PHOTO GALLERY -->
+    <section id="galleryScreen" class="screen">
+        <div class="card gallery-card">
+
+            <div class="decorations">🎉 📸 😂 📸 🎉</div>
+
+            <h1>THE EVIDENCE GALLERY</h1>
+
+            <h2>7 reasons why you're a certified pagal 😂</h2>
+
+            <p class="subtitle">
+                Birthday girl caught in 4K. 👀
+            </p>
+
+            <div class="photo-gallery">
+
+                <div class="polaroid">
+                    <img src="photos/sister1.jpg"
+                         alt="Photo 1"
+                         onclick="openPhoto(this.src)">
+                    <p>CEO of unnecessary drama since Day 1 🎭</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photos/sister2.jpg"
+                         alt="Photo 2"
+                         onclick="openPhoto(this.src)">
+                    <p>Innocent? Suspicious. 🤨</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photos/sister3.jpg"
+                         alt="Photo 3"
+                         onclick="openPhoto(this.src)">
+                    <p>Brain cells left the chat.Outfit stayed 🧠🏖️</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photos/sister4.jpg"
+                         alt="Photo 4"
+                         onclick="openPhoto(this.src)">
+                    <p>No salaryy...just selfiess😂</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photos/sister5.jpg"
+                         alt="Photo 5"
+                         onclick="openPhoto(this.src)">
+                    <p>Photographer:me.💅</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photos/sister6.jpg"
+                         alt="Photo 6"
+                         onclick="openPhoto(this.src)">
+                    <p>My favourite Picture 💗</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photos/sister7.jpg"
+                         alt="Photo 7"
+                         onclick="openPhoto(this.src)">
+                    <p>Rare footage of the birthday girl behaving like a diva... 👑😂</p>
+                </div>
+
+            </div>
+
+            <p class="gallery-footer">
+                Disclaimer: These photos are being used
+                for birthday roasting purposes only. 😂
+            </p>
+
+            <h2 class="ending"> I TOLERATE YOU MORE THAN ANYONE ELSE...💗</h2>
+
+            <button onclick="goToScreen('welcomeScreen')">
+                RESTART THE MISSION 🔄
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- PHOTO ZOOM -->
+    <div id="photoLightbox" class="lightbox" onclick="closePhoto()">
+
+        <button class="lightbox-close" onclick="closePhoto()">
+            ✕
+        </button>
+
+        <img id="lightboxImage" src="" alt="Zoomed photo">
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

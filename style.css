@@ -1,0 +1,502 @@
+
+/* ==========================
+   RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #783d61;
+    background: linear-gradient(135deg, #ffd6e7, #e6d6ff, #d6f4ff);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    padding: 14px 24px;
+    border-radius: 30px;
+    background: #ff69a6;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 12px 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #ff3f91;
+    box-shadow: 0 5px 20px #ffb5d5;
+}
+
+.secondary {
+    background: #a78bd4;
+}
+
+.secondary:hover {
+    background: #8968bd;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+    border: 2px solid #ffb5d5;
+    border-radius: 20px;
+    outline: none;
+    margin: 20px auto;
+    font-size: 16px;
+    text-align: center;
+}
+
+
+/* ==========================
+   SCREEN NAVIGATION
+========================== */
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.screen.active {
+    display: flex;
+}
+
+
+/* ==========================
+   MAIN CARD
+========================== */
+
+.card {
+    width: 100%;
+    max-width: 750px;
+    padding: 40px 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+    box-shadow: 0 12px 40px rgba(130, 70, 120, 0.18);
+    animation: appear 0.6s ease;
+}
+
+.card h1 {
+    color: #ff4f9a;
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.card h2 {
+    color: #a06ac6;
+    margin: 15px 0;
+}
+
+.card p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.decorations {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.warning {
+    color: #e65b98;
+    font-weight: bold;
+}
+
+.hint {
+    color: #b36dc7;
+    font-style: italic;
+}
+
+#errorMessage {
+    color: red;
+    min-height: 25px;
+    font-weight: bold;
+}
+
+
+/* ==========================
+   BIRTHDAY SCREEN
+========================== */
+
+.birthday-card {
+    max-width: 850px;
+}
+
+.wish-title {
+    color: #ff4f9a !important;
+    font-size: 28px;
+}
+
+.wish-message {
+    max-width: 650px;
+    margin: 20px auto !important;
+}
+
+
+/* ==========================
+   CAKE
+========================== */
+
+.cake {
+    position: relative;
+    width: 220px;
+    height: 200px;
+    margin: 35px auto;
+}
+
+.cake-bottom {
+    position: absolute;
+    bottom: 0;
+    width: 220px;
+    height: 70px;
+    background: #ff9ecb;
+    border-radius: 15px 15px 25px 25px;
+    border-bottom: 8px solid #ff6fae;
+}
+
+.cake-middle {
+    position: absolute;
+    bottom: 65px;
+    left: 20px;
+    width: 180px;
+    height: 60px;
+    background: #ffd2e7;
+    border-radius: 15px;
+    border-bottom: 7px solid #ff9ecb;
+}
+
+.cake-top {
+    position: absolute;
+    bottom: 120px;
+    left: 40px;
+    width: 140px;
+    height: 35px;
+    background: #fff0f7;
+    border-radius: 15px;
+}
+
+.candles {
+    position: absolute;
+    bottom: 150px;
+    left: 75px;
+    display: flex;
+    gap: 15px;
+    z-index: 5;
+}
+
+.candle {
+    width: 12px;
+    height: 35px;
+    background: repeating-linear-gradient(
+        45deg,
+        white,
+        white 5px,
+        #ff69a6 5px,
+        #ff69a6 10px
+    );
+    border-radius: 5px;
+    position: relative;
+}
+
+.flame {
+    position: absolute;
+    top: -20px;
+    left: 1px;
+    width: 10px;
+    height: 18px;
+    background: orange;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    animation: flicker 0.4s infinite alternate;
+}
+
+
+/* ==========================
+   MESSAGE SCREEN
+========================== */
+
+.message-card {
+    max-width: 850px;
+}
+
+.subtitle {
+    color: #cb6ba6;
+    font-style: italic;
+}
+
+.message-box {
+    background: #fff1f8;
+    border: 2px dashed #f2b0d2;
+    border-radius: 22px;
+    padding: 25px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.message-box h2 {
+    color: #ff4f9a;
+}
+
+.message-box p {
+    line-height: 2;
+}
+
+.pink-text {
+    color: #e85d9d;
+    font-weight: bold;
+}
+
+.final-message {
+    background: #ffe7f1;
+}
+
+
+/* ==========================
+   PHOTO REVEAL
+========================== */
+
+.gallery-card {
+    max-width: 950px;
+}
+
+.gallery-card h1 {
+    font-size: 35px;
+}
+
+.gallery-subtitle {
+    color: #cb6ba6;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.polaroid {
+    background: white;
+    padding: 12px 12px 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(120, 60, 100, 0.15);
+    transition: 0.3s;
+    transform: rotate(-2deg);
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.04);
+}
+
+.polaroid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.polaroid p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #9d5ac7;
+    margin-top: 15px;
+}
+
+.gallery-footer {
+    color: #d45b9b;
+    font-style: italic;
+    margin: 30px 0;
+}
+
+.ending {
+    margin-top: 30px;
+}
+
+
+/* ==========================
+   PHOTO ZOOM
+========================== */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(25, 10, 30, 0.94);
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox.show {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 95%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 7px solid white;
+    border-radius: 10px;
+    animation: appear 0.3s ease;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    font-size: 24px;
+}
+
+
+/* ==========================
+   FLOATING EMOJIS
+========================== */
+
+#emojiContainer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.floating-emoji {
+    position: absolute;
+    bottom: -40px;
+    animation: floatUp linear forwards;
+    opacity: 0.8;
+}
+
+
+/* ==========================
+   CONFETTI
+========================== */
+
+.confetti {
+    position: fixed;
+    top: -30px;
+    pointer-events: none;
+    z-index: 9998;
+    animation: confettiFall linear forwards;
+}
+
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes flicker {
+    from {
+        transform: rotate(-45deg) scale(1);
+    }
+
+    to {
+        transform: rotate(-45deg) scale(0.8);
+    }
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.8;
+    }
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes confettiFall {
+    from {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media (max-width: 600px) {
+
+    .screen {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 25px 15px;
+    }
+
+    .card h1 {
+        font-size: 28px;
+    }
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .cake {
+        transform: scale(0.85);
+    }
+
+    button {
+        font-size: 14px;
+        padding: 13px 18px;
+    }
+
+}
